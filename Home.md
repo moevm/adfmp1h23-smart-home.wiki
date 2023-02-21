@@ -1,4 +1,4 @@
-
+![model](https://user-images.githubusercontent.com/54914382/220431050-2d8e1833-21ce-46b9-895e-698db8b8c6fd.png)
 
 ## I. Сценарий использования - "Управление устройством"
 
