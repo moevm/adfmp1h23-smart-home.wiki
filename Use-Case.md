@@ -1,4 +1,4 @@
-![model](https://user-images.githubusercontent.com/54914382/220430895-74347378-fb34-4500-a75b-cf4b122048a3.png)
+![Снимок экрана от 2023-02-26 21-49-28](https://user-images.githubusercontent.com/54914382/221430573-9df768ed-a930-4552-b9f9-870c611f7db6.png)
 
 ## I. Сценарий использования - "Управление устройством"
 
